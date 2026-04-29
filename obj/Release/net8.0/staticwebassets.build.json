@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "DIogj+pCW0f7e+iMNuIRSQvc7vS4OEC6zylw8dnQd+M=",
+  "Source": "AzureDotnetApp",
+  "BasePath": "_content/AzureDotnetApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "AzureDotnetApp/wwwroot",
+      "Source": "AzureDotnetApp",
+      "ContentRoot": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/",
+      "BasePath": "_content/AzureDotnetApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/index.html",
+      "SourceId": "AzureDotnetApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/",
+      "BasePath": "_content/AzureDotnetApp",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ]
+}

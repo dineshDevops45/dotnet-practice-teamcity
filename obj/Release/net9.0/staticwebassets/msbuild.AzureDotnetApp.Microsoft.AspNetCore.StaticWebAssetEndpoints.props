@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/AzureDotnetApp/index.5eqojxpzv3.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5eqojxpzv3"},{"Name":"integrity","Value":"sha256-Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M\u002Bz4E="},{"Name":"label","Value":"_content/AzureDotnetApp/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"964"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M\u002Bz4E=\u0022"},{"Name":"Last-Modified","Value":"Sat, 18 Apr 2026 05:42:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/AzureDotnetApp/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M\u002Bz4E="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"964"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M\u002Bz4E=\u0022"},{"Name":"Last-Modified","Value":"Sat, 18 Apr 2026 05:42:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

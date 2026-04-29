@@ -1,0 +1,7 @@
+/Users/dinesh/Desktop/AzureDotnetApp/publish/AzureDotnetApp
+/Users/dinesh/Desktop/AzureDotnetApp/publish/appsettings.Development.json
+/Users/dinesh/Desktop/AzureDotnetApp/publish/appsettings.json
+/Users/dinesh/Desktop/AzureDotnetApp/publish/AzureDotnetApp.dll
+/Users/dinesh/Desktop/AzureDotnetApp/publish/AzureDotnetApp.deps.json
+/Users/dinesh/Desktop/AzureDotnetApp/publish/AzureDotnetApp.runtimeconfig.json
+/Users/dinesh/Desktop/AzureDotnetApp/publish/AzureDotnetApp.pdb

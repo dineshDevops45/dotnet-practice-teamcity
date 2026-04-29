@@ -1,0 +1,11 @@
+<script>
+    function loadMessage() {
+        fetch('/api/message')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('message').innerText = data;
+            });
+    }
+
+    loadMessage();
+</script>

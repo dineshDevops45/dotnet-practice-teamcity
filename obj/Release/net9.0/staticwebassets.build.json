@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "BFBpC55TeD/Dn0mTjL/t2SO7TiSr2TiPNQ5kkqmfPDQ=",
+  "Source": "AzureDotnetApp",
+  "BasePath": "_content/AzureDotnetApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "AzureDotnetApp/wwwroot",
+      "Source": "AzureDotnetApp",
+      "ContentRoot": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/",
+      "BasePath": "_content/AzureDotnetApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/dinesh/Desktop/AzureDotnetApp/obj/Release/net9.0/compressed/uznzctb10w-5eqojxpzv3.gz",
+      "SourceId": "AzureDotnetApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/dinesh/Desktop/AzureDotnetApp/obj/Release/net9.0/compressed/",
+      "BasePath": "_content/AzureDotnetApp",
+      "RelativePath": "index#[.{fingerprint=5eqojxpzv3}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "0cs0vj3n9o",
+      "Integrity": "kNX87sJAbyXylacUJl6NzEsNbeVhA4UVX/oytZ8XN7M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/index.html",
+      "SourceId": "AzureDotnetApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/",
+      "BasePath": "_content/AzureDotnetApp",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5eqojxpzv3",
+      "Integrity": "Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.5eqojxpzv3.html",
+      "AssetFile": "/Users/dinesh/Desktop/AzureDotnetApp/obj/Release/net9.0/compressed/uznzctb10w-5eqojxpzv3.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001779359431"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "561"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kNX87sJAbyXylacUJl6NzEsNbeVhA4UVX/oytZ8XN7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 05:42:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5eqojxpzv3"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E="
+        }
+      ]
+    },
+    {
+      "Route": "index.5eqojxpzv3.html",
+      "AssetFile": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "964"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 05:42:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5eqojxpzv3"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E="
+        }
+      ]
+    },
+    {
+      "Route": "index.5eqojxpzv3.html.gz",
+      "AssetFile": "/Users/dinesh/Desktop/AzureDotnetApp/obj/Release/net9.0/compressed/uznzctb10w-5eqojxpzv3.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "561"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kNX87sJAbyXylacUJl6NzEsNbeVhA4UVX/oytZ8XN7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 05:42:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5eqojxpzv3"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kNX87sJAbyXylacUJl6NzEsNbeVhA4UVX/oytZ8XN7M="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/dinesh/Desktop/AzureDotnetApp/obj/Release/net9.0/compressed/uznzctb10w-5eqojxpzv3.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001779359431"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "561"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kNX87sJAbyXylacUJl6NzEsNbeVhA4UVX/oytZ8XN7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 05:42:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/dinesh/Desktop/AzureDotnetApp/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "964"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 05:42:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y/0hRBGAAUbIh0gvfUcloD1YIQltHrKeOtiOf7M+z4E="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/Users/dinesh/Desktop/AzureDotnetApp/obj/Release/net9.0/compressed/uznzctb10w-5eqojxpzv3.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "561"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kNX87sJAbyXylacUJl6NzEsNbeVhA4UVX/oytZ8XN7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 05:42:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kNX87sJAbyXylacUJl6NzEsNbeVhA4UVX/oytZ8XN7M="
+        }
+      ]
+    }
+  ]
+}
